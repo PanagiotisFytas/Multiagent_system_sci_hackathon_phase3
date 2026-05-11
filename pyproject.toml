@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-data-assistant-demo"
+version = "0.1.0"
+description = "Hackathon demo for a multi-agent research data assistant built with LangGraph."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=2.0",
+  "langgraph>=0.2",
+  "streamlit>=1.35",
+]
+
+[project.scripts]
+research-assistant = "research_data_assistant.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
