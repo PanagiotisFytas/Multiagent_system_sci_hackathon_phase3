@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific generated or private content
+.DS_Store
+.pycache/
+data/
+out/
+.idea/
+.vscode/
